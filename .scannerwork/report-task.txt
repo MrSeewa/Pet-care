@@ -1,6 +1,6 @@
-projectKey=petcare
+projectKey=petcare-backend
 serverUrl=http://localhost:9000
 serverVersion=26.10.0.133078
-dashboardUrl=http://localhost:9000/dashboard?id=petcare
-ceTaskId=041b8702-602e-4dbe-9b41-0ada6573a070
-ceTaskUrl=http://localhost:9000/api/ce/task?id=041b8702-602e-4dbe-9b41-0ada6573a070
+dashboardUrl=http://localhost:9000/dashboard?id=petcare-backend
+ceTaskId=a8baffa0-cab7-4c5d-9a03-f2f85353fb9d
+ceTaskUrl=http://localhost:9000/api/ce/task?id=a8baffa0-cab7-4c5d-9a03-f2f85353fb9d
