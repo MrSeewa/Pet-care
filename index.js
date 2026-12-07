@@ -12,12 +12,15 @@ const app = express();
 app.disable('x-powered-by');
 app.use(express.json());
 
-// CORS para desarrollo con React/Vite en puerto 5173
+// Cabeceras de seguridad y CORS para desarrollo con React/Vite en puerto 5173
 app.use((req, res, next) => {
     const allowedOrigin = process.env.CORS_ORIGIN || 'http://localhost:5173';
     res.setHeader('Access-Control-Allow-Origin', allowedOrigin);
     res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
     res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('X-Frame-Options', 'DENY');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
     if (req.method === 'OPTIONS') {
         return res.sendStatus(204);
     }
